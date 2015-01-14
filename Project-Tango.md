@@ -1,5 +1,5 @@
 # Project Tango
-# Installing TADP
+## Installing TADP
 Download TADP from nvidia
 
 ## Dependencies
